@@ -1,0 +1,30 @@
+{
+  "name": "clearpath-scanner-backend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc --noEmit -p tsconfig.json",
+    "start": "tsx src/index.ts",
+    "test": "tsx --test src/*.test.ts",
+    "install:browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.3.0",
+    "ipaddr.js": "^2.5.0",
+    "pg": "^8.16.3",
+    "playwright": "^1.66.1",
+    "tsx": "^4.23.16"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.15.5",
+    "typescript": "~7.0.2"
+  }
+}

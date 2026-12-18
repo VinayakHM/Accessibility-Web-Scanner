@@ -1,0 +1,30 @@
+{
+  "name": "accessibility-web-scanner",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,green \"npm:dev:backend\" \"npm:dev:client\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:client": "vite --host 127.0.0.1",
+    "build": "tsc -b && npm --prefix backend run build && vite build",
+    "lint": "oxlint",
+    "test": "npm --prefix backend test",
+    "preview": "vite preview",
+    "start": "npm --prefix backend start"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "concurrently": "^10.1.0",
+    "oxlint": "^1.97.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.3"
+  }
+}
